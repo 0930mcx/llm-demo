@@ -1,0 +1,6 @@
+Best validation loss: 0.030
+Best validation perplexity: 1.02
+Final validation perplexity: 1.02
+Total training steps: 300
+Model parameters: 5.27M
+Vocabulary size: 34
